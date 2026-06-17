@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lillien's Dessert | 手作甜點與餅乾宅配</title>
+    <meta name="description" content="Lillien's Dessert 提供高品質的手作鬆餅、手工布丁、蛋糕、咖啡與各式飲品，並提供精緻手工餅乾的常溫宅配服務，為您獻上最細緻的法式浪漫。">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">Lillien's</span> Dessert
+            </a>
+            <nav class="nav-links">
+                <a href="#about">關於我們</a>
+                <a href="#menu">精選菜單</a>
+                <a href="#delivery-zone">餅乾宅配</a>
+                <a href="#footer">聯絡資訊</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="cart-toggle-btn" id="cart-toggle" aria-label="打開購物車">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-badge" id="cart-count">0</span>
+                </button>
+                <button class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="打開選單">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-nav-overlay" id="mobile-nav">
+        <button class="close-mobile-nav" id="close-mobile-nav"><i class="fa-solid fa-xmark"></i></button>
+        <div class="mobile-links">
+            <a href="#about" class="mobile-link">關於我們</a>
+            <a href="#menu" class="mobile-link">精選菜單</a>
+            <a href="#delivery-zone" class="mobile-link">餅乾宅配</a>
+            <a href="#footer" class="mobile-link">聯絡資訊</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h2 class="hero-subtitle">MAISON DE PÂTISSERIE</h2>
+            <h1 class="hero-title">凝聚溫暖與甜美的手作感動</h1>
+            <p class="hero-desc">在這裡，每一道甜點都是一封寫給味蕾的情書。我們堅持使用頂級天然原料，現烤鬆餅、滑嫩布丁與特調飲品，伴您共度優雅的午後時光。</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">瀏覽精選菜單</a>
+                <a href="#delivery-zone" class="btn btn-secondary">線上宅配餅乾</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <i class="fa-solid fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text" data-aos="fade-right">
+                    <div class="section-header">
+                        <span class="sub-title">Brand Story</span>
+                        <h2 class="section-title">關於 Lillien's Dessert</h2>
+                    </div>
+                    <p>我們堅信甜點不僅是食物，更是傳遞幸福與分享喜悅的媒介。為了保證每一口完美的口感，實體店內提供熱騰騰的現烤鬆餅、手工焦糖布丁、精緻千層蛋糕與拉花拿鐵咖啡，誠摯地邀請您前來內用或親自取貨，享受最佳風味。</p>
+                    
+                    <div class="quote-box">
+                        <p>「因為蛋糕與布丁口感細緻嬌嫩，在宅配運送中極易碰撞受損、失去精美的外觀，因此我們決定：**蛋糕、布丁、鬆餅與飲料僅限店內享用及自取**。」</p>
+                    </div>
+
+                    <p>但為了能將這份甜蜜分享給更多遠方的朋友，我們特別研發了能夠常溫或冷藏保存、結構穩定且不易受損的 **「手作禮盒餅乾」**。透過專業包裝，將每一片香脆札實的經典美味，安全宅配到您家門口。</p>
+                </div>
+                <div class="about-image-wrapper" data-aos="fade-left">
+                    <div class="pattern-bg"></div>
+                    <img src="images/hero_bg.png" alt="Lillien's Dessert 店內擺設" class="about-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-section" id="menu">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-title">Artisanal Menu</span>
+                <h2 class="section-title">精選菜單</h2>
+                <p class="section-desc">我們精選每一道原料，為您打造最精緻的午茶體驗。蛋糕、鬆餅、布丁與飲品限店內取貨或內用；手工餅乾提供全台宅配服務。</p>
+            </div>
+
+            <!-- Category Filter Tabs -->
+            <div class="category-tabs">
+                <button class="tab-btn active" data-filter="all">全部品項</button>
+                <button class="tab-btn" data-filter="cake">經典蛋糕</button>
+                <button class="tab-btn" data-filter="waffle">手作鬆餅</button>
+                <button class="tab-btn" data-filter="pudding">滑嫩布丁</button>
+                <button class="tab-btn" data-filter="coffee">精品咖啡</button>
+                <button class="tab-btn" data-filter="drink">特調飲品</button>
+                <button class="tab-btn" data-filter="cookie">宅配餅乾</button>
+            </div>
+
+            <!-- Menu Grid -->
+            <div class="menu-grid" id="menu-grid">
+                <!-- Javascript will render items here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Cookie Delivery Banner -->
+    <section class="delivery-zone" id="delivery-zone">
+        <div class="container">
+            <div class="delivery-banner-card">
+                <div class="delivery-banner-content">
+                    <span class="badge-delivery">宅配專區</span>
+                    <h2>Lillien's 經典手工餅乾宅配服務</h2>
+                    <p>想念經典的奶油香氣或是法式酥餅的鬆軟口感嗎？不論您身在何處，我們的宅配服務都能為您送達。每一盒餅乾皆採用雙重防撞包裝，確保外觀完美無瑕。</p>
+                    <ul class="delivery-features">
+                        <li><i class="fa-solid fa-truck-fast"></i> <strong>常溫/冷藏宅配</strong> - 餅乾風味完整封存，安全出貨</li>
+                        <li><i class="fa-solid fa-gift"></i> <strong>質感鐵盒包裝</strong> - 送禮自用兩相宜，封口條抗受潮</li>
+                        <li><i class="fa-solid fa-check"></i> <strong>滿額免運費</strong> - 購物車金額滿 $1,000 即享免運 (未滿收 $120)</li>
+                    </ul>
+                    <a href="#menu" class="btn btn-primary" onclick="filterCategory('cookie')">立即選購宅配餅乾</a>
+                </div>
+                <div class="delivery-banner-image">
+                    <img src="images/category_cookie.png" alt="手工餅乾禮盒">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Sidebar / Drawer -->
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-drawer-overlay" id="cart-overlay"></div>
+        <div class="cart-drawer-content">
+            <div class="cart-header">
+                <h3>您的購物車 (僅限宅配餅乾)</h3>
+                <button class="close-cart-btn" id="close-cart"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            
+            <div class="cart-body" id="cart-items-container">
+                <!-- Cart items will be dynamic -->
+            </div>
+
+            <div class="cart-footer">
+                <div class="cart-summary-row">
+                    <span>商品小計</span>
+                    <span id="cart-subtotal">$0</span>
+                </div>
+                <div class="cart-summary-row">
+                    <span>宅配運費 <small class="shipping-hint">(滿 $1000 免運)</small></span>
+                    <span id="cart-shipping">$0</span>
+                </div>
+                <div class="cart-summary-row total-row">
+                    <span>總計金額</span>
+                    <span id="cart-total">$0</span>
+                </div>
+                <button class="btn btn-primary btn-block checkout-trigger-btn" id="checkout-trigger" disabled>
+                    前往填寫宅配資料
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Ingredient Detail Modal -->
+    <div class="modal" id="ingredient-modal">
+        <div class="modal-overlay" id="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="close-modal-btn" id="close-modal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-body-layout">
+                <div class="modal-image-wrapper">
+                    <img src="" alt="" id="modal-item-image">
+                </div>
+                <div class="modal-info">
+                    <span class="modal-tag" id="modal-item-tag"></span>
+                    <h3 id="modal-item-name"></h3>
+                    <div class="modal-price" id="modal-item-price"></div>
+                    
+                    <div class="info-group">
+                        <h4><i class="fa-solid fa-leaf"></i> 產品成分</h4>
+                        <p id="modal-item-ingredients"></p>
+                    </div>
+
+                    <div class="info-group">
+                        <h4><i class="fa-solid fa-triangle-exclamation"></i> 過敏原提示</h4>
+                        <p id="modal-item-allergens"></p>
+                    </div>
+
+                    <div class="info-group">
+                        <h4><i class="fa-solid fa-box-archive"></i> 保存與食用方式</h4>
+                        <p id="modal-item-storage"></p>
+                    </div>
+                    
+                    <div id="modal-cart-action-container">
+                        <!-- Will display add to cart or Pickup Only warning -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="modal" id="checkout-modal">
+        <div class="modal-overlay" id="checkout-overlay"></div>
+        <div class="modal-content checkout-modal-content">
+            <button class="close-modal-btn" id="close-checkout"><i class="fa-solid fa-xmark"></i></button>
+            
+            <div class="checkout-layout">
+                <div class="checkout-form-side">
+                    <h3>宅配配送資訊</h3>
+                    <p class="subtitle">請填寫正確的收件資訊，我們將於指定日期為您送達。</p>
+                    
+                    <form id="checkout-form" class="checkout-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="cust-name">收件人姓名 <span class="required">*</span></label>
+                                <input type="text" id="cust-name" required placeholder="例如：林莉莉">
+                            </div>
+                            <div class="form-group">
+                                <label for="cust-phone">聯絡電話 <span class="required">*</span></label>
+                                <input type="tel" id="cust-phone" required placeholder="例如：0912345678">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="cust-email">電子信箱 <span class="required">*</span></label>
+                            <input type="email" id="cust-email" required placeholder="例如：lillien@example.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="cust-address">宅配收件地址 <span class="required">*</span></label>
+                            <input type="text" id="cust-address" required placeholder="請輸入包含縣市的完整配送地址">
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="delivery-date">指定配送日期 <span class="required">*</span></label>
+                                <input type="date" id="delivery-date" required>
+                                <small class="input-hint">註：宅配最快需 3 個工作天出貨</small>
+                            </div>
+                            <div class="form-group">
+                                <label for="payment-method">付款方式 <span class="required">*</span></label>
+                                <select id="payment-method" required>
+                                    <option value="" disabled selected>請選擇付款方式</option>
+                                    <option value="credit">線上信用卡刷卡</option>
+                                    <option value="linepay">LINE Pay 快速結帳</option>
+                                    <option value="transfer">銀行轉帳匯款</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="order-notes">備註事項 (選填)</label>
+                            <textarea id="order-notes" rows="2" placeholder="例如：若無人收件請放管理室、餅乾禮盒需附紙袋等"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block" id="submit-order-btn">
+                            確認送出宅配訂單
+                        </button>
+                    </form>
+                </div>
+
+                <div class="checkout-summary-side">
+                    <h3>訂單明細</h3>
+                    <div class="summary-items" id="checkout-summary-items">
+                        <!-- Dynamic items -->
+                    </div>
+                    <div class="summary-pricing">
+                        <div class="price-row">
+                            <span>商品小計</span>
+                            <span id="checkout-subtotal">$0</span>
+                        </div>
+                        <div class="price-row">
+                            <span>宅配運費</span>
+                            <span id="checkout-shipping">$0</span>
+                        </div>
+                        <hr>
+                        <div class="price-row grand-total">
+                            <span>應付總額</span>
+                            <span id="checkout-total">$0</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Receipt Modal -->
+    <div class="modal" id="success-modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content success-content">
+            <div class="success-icon">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <h2>訂單提交成功！</h2>
+            <p>感謝您向 Lillien's Dessert 訂購手工餅乾。</p>
+            <p class="success-notice">我們已將訂單確認信寄送至您的電子信箱。甜點師正加緊為您新鮮製作！</p>
+            
+            <div class="receipt-box">
+                <div class="receipt-header">
+                    <h4>Lillien's Dessert 宅配單</h4>
+                    <span id="receipt-id">單號：LSD2026061701</span>
+                </div>
+                <div class="receipt-body">
+                    <div class="receipt-row"><strong>收件人：</strong><span id="receipt-name"></span></div>
+                    <div class="receipt-row"><strong>電話：</strong><span id="receipt-phone"></span></div>
+                    <div class="receipt-row"><strong>地址：</strong><span id="receipt-address"></span></div>
+                    <div class="receipt-row"><strong>指定送達日：</strong><span id="receipt-date"></span></div>
+                    <div class="receipt-row"><strong>付款方式：</strong><span id="receipt-payment"></span></div>
+                    <hr>
+                    <div class="receipt-row grand-total"><strong>結帳總額：</strong><span id="receipt-total"></span></div>
+                </div>
+            </div>
+
+            <button class="btn btn-primary" id="close-success-btn">返回首頁</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <h3>Lillien's Dessert</h3>
+                    <p class="tagline">以誠摯手作溫度，凝結午後悠閒時光。</p>
+                    <p class="description">店內供應手工蛋糕、現烤格子鬆餅、古法焦糖布丁及精品義式咖啡。另提供獨家手工餅乾全台宅配服務，將幸福直送家門。</p>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Line"><i class="fa-brands fa-line"></i></a>
+                    </div>
+                </div>
+                <div class="footer-contact">
+                    <h4>聯絡與營業資訊</h4>
+                    <ul>
+                        <li><i class="fa-solid fa-location-dot"></i> 台北市大安區甜點路 77 號 1 樓 (捷運大安站旁)</li>
+                        <li><i class="fa-solid fa-phone"></i> (02) 2700-8888</li>
+                        <li><i class="fa-solid fa-envelope"></i> contact@lilliensdessert.com</li>
+                        <li><i class="fa-solid fa-clock"></i> 週二至週日 12:00 - 20:00 (每週一公休)</li>
+                    </ul>
+                </div>
+                <div class="footer-map-mock">
+                    <h4>門市位置</h4>
+                    <div class="map-placeholder">
+                        <i class="fa-solid fa-map-location-dot"></i>
+                        <span>門市地圖資訊</span>
+                        <small>台北市大安區甜點路 77 號 1 樓</small>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Lillien's Dessert. All Rights Reserved. Designed by Antigravity.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- App Script -->
+    <script src="app.js"></script>
+</body>
+</html>
